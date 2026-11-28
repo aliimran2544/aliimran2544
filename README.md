@@ -11,9 +11,9 @@ First-year Computer Science student at the University of Toronto. I like turning
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Autonomous Vacuum Robot](https://github.com/aliimran2544/autonomous-vacuum-robot) | Cleans a room on its own, avoids obstacles, phone control. 2nd place at the MASE science fair 2024 and 2025 | Arduino, C++ |
-| [Distance-Measuring Robot](https://github.com/aliimran2544/distance-measuring-robot) | Measures the distance between two objects with one sensor and the Law of Cosines | Arduino, C++ |
-| [Rubik's Cube Timer](https://github.com/aliimran2544/rubiks-cube-timer) | Speedcubing timer with best single, mean of 3 and WCA average of 5 | Python, tkinter |
+| [Autonomous Vacuum Robot](https://github.com/aliimran2544/autonomous-vacuum-robot) | Cleans a room on its own and steers around obstacles. 2nd place in 2024 and 2025 at MASE, one of the UAE's largest inter-school science competitions | Arduino, C++ |
+| [Distance-Measuring Robot](https://github.com/aliimran2544/distance-measuring-robot) | Measures the distance between two objects without touching them, using one sensor and the Law of Cosines | Arduino, C++ |
+| [Rubik's Cube Timer](https://github.com/aliimran2544/rubiks-cube-timer) | Desktop timer that calculates best single, mean of 3 and the official WCA average of 5 | Python, tkinter |
 
 ## Tools
 
